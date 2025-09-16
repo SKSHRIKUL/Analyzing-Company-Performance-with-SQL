@@ -1,0 +1,10 @@
+"emp_name","emp_age_on_hire","manager","emp_title","manager_title"
+Andrew Fuller,"40 years 5 mons 24 days",,"Vice President, Sales",
+Anne Dodsworth,"28 years 9 mons 19 days",Steven Buchanan,Sales Representative,Sales Manager
+Janet Leverling,"28 years 7 mons 2 days",Andrew Fuller,Sales Representative,"Vice President, Sales"
+Laura Callahan,"36 years 1 mon 27 days",Andrew Fuller,Inside Sales Coordinator,"Vice President, Sales"
+Margaret Peacock,"55 years 7 mons 14 days",Andrew Fuller,Sales Representative,"Vice President, Sales"
+Michael Suyama,"30 years 3 mons 15 days",Steven Buchanan,Sales Representative,Sales Manager
+Nancy Davolio,"43 years 4 mons 24 days",Andrew Fuller,Sales Representative,"Vice President, Sales"
+Robert King,"33 years 7 mons 4 days",Steven Buchanan,Sales Representative,Sales Manager
+Steven Buchanan,"38 years 7 mons 13 days",Andrew Fuller,Sales Manager,"Vice President, Sales"

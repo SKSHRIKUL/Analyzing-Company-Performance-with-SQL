@@ -1,0 +1,68 @@
+category_name,product_name,avg,unit_price,median,position_avg,position_median
+Beverages,Chartreuse verte,46.03,18,18,Below average,Equal Median
+Beverages,Côte de Blaye,46.03,263.5,18,Above average,Above Median
+Beverages,Ipoh Coffee,46.03,46,18,Below average,Above Median
+Beverages,Lakkalikööri,46.03,18,18,Below average,Equal Median
+Beverages,Laughing Lumberjack Lager,46.03,14,18,Below average,Below Median
+Beverages,Outback Lager,46.03,15,18,Below average,Below Median
+Beverages,Rhönbräu Klosterbier,46.03,7.75,18,Below average,Below Median
+Beverages,Sasquatch Ale,46.03,14,18,Below average,Below Median
+Beverages,Steeleye Stout,46.03,18,18,Below average,Equal Median
+Condiments,Aniseed Syrup,22.99,10,21.2,Below average,Below Median
+Condiments,Chef Anton's Cajun Seasoning,22.99,22,21.2,Below average,Above Median
+Condiments,Genen Shouyu,22.99,13,21.2,Below average,Below Median
+Condiments,Grandma's Boysenberry Spread,22.99,25,21.2,Above average,Above Median
+Condiments,Gula Malacca,22.99,19.45,21.2,Below average,Below Median
+Condiments,Louisiana Fiery Hot Pepper Sauce,22.99,21.05,21.2,Below average,Below Median
+Condiments,Louisiana Hot Spiced Okra,22.99,17,21.2,Below average,Below Median
+Condiments,Northwoods Cranberry Sauce,22.99,40,21.2,Above average,Above Median
+Condiments,Original Frankfurter grüne Soße,22.99,13,21.2,Below average,Below Median
+Condiments,Sirop d'érable,22.99,28.5,21.2,Above average,Above Median
+Condiments,Vegie-spread,22.99,43.9,21.2,Above average,Above Median
+Confections,Chocolade,25.16,12.75,16.25,Below average,Below Median
+Confections,Gumbär Gummibärchen,25.16,31.23,16.25,Above average,Above Median
+Confections,Maxilaku,25.16,20,16.25,Below average,Above Median
+Confections,NuNuCa Nuß-Nougat-Creme,25.16,14,16.25,Below average,Below Median
+Confections,Pavlova,25.16,17.45,16.25,Below average,Above Median
+Confections,Schoggi Schokolade,25.16,43.9,16.25,Above average,Above Median
+Confections,Scottish Longbreads,25.16,12.5,16.25,Below average,Below Median
+Confections,Sir Rodney's Marmalade,25.16,81,16.25,Above average,Above Median
+Confections,Sir Rodney's Scones,25.16,10,16.25,Below average,Below Median
+Confections,Tarte au sucre,25.16,49.3,16.25,Above average,Above Median
+Confections,Teatime Chocolate Biscuits,25.16,9.2,16.25,Below average,Below Median
+Confections,Valkoinen suklaa,25.16,16.25,16.25,Below average,Equal Median
+Confections,Zaanse koeken,25.16,9.5,16.25,Below average,Below Median
+Dairy Products,Camembert Pierrot,28.73,34,33,Above average,Above Median
+Dairy Products,Flotemysost,28.73,21.5,33,Below average,Below Median
+Dairy Products,Geitost,28.73,2.5,33,Below average,Below Median
+Dairy Products,Gorgonzola Telino,28.73,12.5,33,Below average,Below Median
+Dairy Products,Gudbrandsdalsost,28.73,36,33,Above average,Above Median
+Dairy Products,Mascarpone Fabioli,28.73,32,33,Above average,Below Median
+Dairy Products,Mozzarella di Giovanni,28.73,34.8,33,Above average,Above Median
+Dairy Products,Queso Cabrales,28.73,21,33,Below average,Below Median
+Dairy Products,Queso Manchego La Pastora,28.73,38,33,Above average,Above Median
+Dairy Products,Raclette Courdavault,28.73,55,33,Above average,Above Median
+Grains/Cereals,Filo Mix,21.29,7,19.5,Below average,Below Median
+Grains/Cereals,Gnocchi di nonna Alice,21.29,38,19.5,Above average,Above Median
+Grains/Cereals,Gustaf's Knäckebröd,21.29,21,19.5,Below average,Above Median
+Grains/Cereals,Ravioli Angelo,21.29,19.5,19.5,Below average,Equal Median
+Grains/Cereals,Tunnbröd,21.29,9,19.5,Below average,Below Median
+Grains/Cereals,Wimmers gute Semmelknödel,21.29,33.25,19.5,Above average,Above Median
+Meat/Poultry,Pâté chinois,15.72,24,35.9,Above average,Below Median
+Meat/Poultry,Tourtière,15.72,7.45,35.9,Below average,Below Median
+Produce,Longlife Tofu,29.06,10,30,Below average,Below Median
+Produce,Manjimup Dried Apples,29.06,53,30,Above average,Above Median
+Produce,Tofu,29.06,23.25,30,Below average,Below Median
+Produce,Uncle Bob's Organic Dried Pears,29.06,30,30,Above average,Equal Median
+Seafood,Boston Crab Meat,20.68,18.4,16.7,Below average,Above Median
+Seafood,Carnarvon Tigers,20.68,62.5,16.7,Above average,Above Median
+Seafood,Escargots de Bourgogne,20.68,13.25,16.7,Below average,Below Median
+Seafood,Gravad lax,20.68,26,16.7,Above average,Above Median
+Seafood,Ikura,20.68,31,16.7,Above average,Above Median
+Seafood,Inlagd Sill,20.68,19,16.7,Below average,Above Median
+Seafood,Jack's New England Clam Chowder,20.68,9.65,16.7,Below average,Below Median
+Seafood,Konbu,20.68,6,16.7,Below average,Below Median
+Seafood,Nord-Ost Matjeshering,20.68,25.89,16.7,Above average,Above Median
+Seafood,Rogede sild,20.68,9.5,16.7,Below average,Below Median
+Seafood,Röd Kaviar,20.68,15,16.7,Below average,Below Median
+Seafood,Spegesild,20.68,12,16.7,Below average,Below Median

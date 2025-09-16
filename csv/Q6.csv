@@ -1,0 +1,23 @@
+"category_name","price_range","total_amount","order_volume"
+Beverages,"20 to 50",1287,28
+Beverages,Below 20,4964,352
+Beverages,over 50,6323,24
+Condiments,"20 to 50",3570,128
+Condiments,Below 20,1291,88
+Confections,"20 to 50",4176,110
+Confections,Below 20,2583,208
+Confections,over 50,1295,16
+Dairy Products,"20 to 50",6873,229
+Dairy Products,Below 20,713,83
+Dairy Products,over 50,2967,54
+Grains/Cereals,"20 to 50",3187,94
+Grains/Cereals,Below 20,1247,102
+Meat/Poultry,"20 to 50",3213,100
+Meat/Poultry,Below 20,266,36
+Meat/Poultry,over 50,4444,37
+Produce,"20 to 50",2883,84
+Produce,Below 20,129,13
+Produce,over 50,2065,39
+Seafood,"20 to 50",2003,71
+Seafood,Below 20,2929,232
+Seafood,over 50,1685,27

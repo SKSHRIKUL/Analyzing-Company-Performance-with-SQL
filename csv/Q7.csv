@@ -1,0 +1,22 @@
+category_name,continents,unit_on_order,unit_in_stock,reorder_level
+Beverages,America,0,203,40
+Beverages,Asia-pacific,20,32,55
+Beverages,Europe,40,324,100
+Condiments,America,100,372,70
+Condiments,Asia-pacific,0,90,25
+Condiments,Europe,70,45,40
+Confections,America,0,17,0
+Confections,Asia-pacific,0,29,10
+Confections,Europe,180,340,155
+Dairy Products,Europe,140,393,110
+Grains/Cereals,Asia-pacific,0,64,25
+Grains/Cereals,Europe,90,244,130
+Meat/Poultry,America,0,136,30
+Meat/Poultry,Asia-pacific,0,29,0
+Meat/Poultry,Europe,0,0,0
+Produce,America,0,15,10
+Produce,Asia-pacific,20,59,15
+Produce,Europe,0,26,0
+Seafood,America,0,208,40
+Seafood,Asia-pacific,0,97,5
+Seafood,Europe,120,396,100
